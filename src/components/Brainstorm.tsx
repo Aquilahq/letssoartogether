@@ -11,9 +11,10 @@ const Brainstorm = () => {
   useEffect(() => { localStorage.setItem("soar-vision-selections", JSON.stringify(selected)); }, [selected]);
   const toggle = (item: string) => setSelected((current) => current.includes(item) ? current.filter((x) => x !== item) : [...current, item]);
   const saveIdea = () => { localStorage.setItem("soar-vision", idea); setSaved(true); setTimeout(() => setSaved(false), 2500); };
-  const sendBrief = () => {
+  const sendBrief = async () => {
     const body = `Where this came from: Vision Lab — Brainstorm starter section\nMy big idea:\n${idea}\n\nI want help with:\n${selected.join(", ") || "I am still exploring"}`;
-    window.location.href = `mailto:hello@letssoartogether.com?subject=${encodeURIComponent("From the Vision Lab — my project idea")}&body=${encodeURIComponent(body)}`;
+    const name=window.prompt("Your name"); if(!name)return; const email=window.prompt("Your email address"); if(!email)return;
+    try { const r=await fetch("/api/send-notebook",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({name,email,message:body,subject:"Vision Lab project idea",origin:"/vision-lab"})}); const result=await r.json(); if(!r.ok || !result.ok)throw new Error(result.error); window.alert("Your brief was sent."); } catch { window.alert("Unable to send. Please try again."); }
   };
   return <section id="vision-lab" className="depth-section vision-depth bg-primary py-24 text-primary-foreground">
     <div className="container mx-auto grid gap-12 px-6 md:grid-cols-[0.8fr_1.2fr] md:px-12">

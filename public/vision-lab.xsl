@@ -38,7 +38,7 @@
         <h2>Ideas and choices</h2>
         <div class="grid"><div class="card"><h3>Paths</h3><ul><xsl:for-each select="discoveryJourney/paths/item"><li><xsl:value-of select="."/></li></xsl:for-each></ul></div><div class="card"><h3>Thinking styles</h3><ul><xsl:for-each select="discoveryJourney/thinkingStyles/item"><li><xsl:value-of select="."/></li></xsl:for-each></ul></div></div>
         <xsl:if test="discoveryJourney/ideas/idea"><h2>Idea wall</h2><div class="grid"><xsl:for-each select="discoveryJourney/ideas/idea"><div class="card"><h3><xsl:value-of select="title"/></h3><p><xsl:value-of select="text"/></p></div></xsl:for-each></div></xsl:if>
-        <footer>Ready for the next step? · hello@letssoartogether.com · letssoartogether.com</footer>
+        <footer>Ready for the next step? · Contact Aquila · letssoartogether.com</footer>
       </body>
     </html>
   </xsl:template>
