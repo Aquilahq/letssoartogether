@@ -13,6 +13,7 @@ import Sagp from "./pages/Sagp";
 import SagpService from "./pages/SagpService";
 import WorkWithAquila from "./pages/WorkWithAquila";
 import Contracting from "./pages/Contracting";
+import ServiceLanding from "./pages/ServiceLanding";
 
 const queryClient = new QueryClient();
 
@@ -36,6 +37,7 @@ const App = () => (
           <Route path="/work-with-aquila" element={<WorkWithAquila />} />
           <Route path="/government-contracting" element={<Contracting />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
+          <Route path="/services/:slug" element={<ServiceLanding />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </BrowserRouter>

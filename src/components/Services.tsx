@@ -1,30 +1,34 @@
-import { useState } from "react";
+import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import { Megaphone, Palette, PenTool, TrendingUp } from "lucide-react";
-import ServiceQuestionnaire from "./ServiceQuestionnaire";
 
-const services = [
+
+export const services = [
   {
     icon: Megaphone,
     title: "Public Relations",
+    slug: "public-relations",
     description: "Strategic media placements, press releases, and crisis management to build and protect your reputation.",
     questions: ["What story or message needs to reach people?", "Who needs to hear it, and what should they do next?", "What has already been tried?"],
   },
   {
     icon: Palette,
     title: "Graphic Design",
+    slug: "graphic-design",
     description: "Visual storytelling through print and digital design that captures attention and communicates clearly.",
     questions: ["What do you need designed, and where will it be used?", "What should the design make people feel or do?", "Which visual references, colors, or styles feel right to you?"],
   },
   {
     icon: PenTool,
     title: "Logo & Branding",
+    slug: "logo-branding",
     description: "Distinctive logos and comprehensive brand identities that make your organization instantly recognizable.",
     questions: ["What should your brand be known for?", "Who are you trying to connect with?", "What feels right—or wrong—about your current identity?"],
   },
   {
     icon: TrendingUp,
     title: "Media Strategy",
+    slug: "media-strategy",
     description: "Data-driven campaigns that maximize your reach and connect you with the audiences that matter most.",
     questions: ["Which channels or platforms matter most to your audience?", "What are you trying to grow, launch, or change?", "What content has performed well—or felt difficult to sustain?"],
   },
@@ -40,7 +44,7 @@ const cardVariants = {
 };
 
 const Services = () => {
-  const [selectedService, setSelectedService] = useState<(typeof services)[number] | null>(null);
+
   return <>
   <section id="services" className="depth-section py-28 bg-secondary/30">
     <div className="container mx-auto px-6 md:px-12">
@@ -76,13 +80,13 @@ const Services = () => {
               <s.icon className="w-6 h-6 text-primary" />
             </div>
             <h3 className="font-display text-xl font-semibold mb-3">{s.title}</h3>
-            <p className="flex-1 font-body text-muted-foreground text-sm leading-relaxed">{s.description}</p><button type="button" onClick={() => setSelectedService(s)} className="mt-6 inline-flex text-sm font-semibold text-primary opacity-80 transition-opacity hover:opacity-100">Open questionnaire →</button>
+            <p className="flex-1 font-body text-muted-foreground text-sm leading-relaxed">{s.description}</p><Link to={`/services/${s.slug}`} className="mt-6 inline-flex text-sm font-semibold text-primary opacity-80 transition-opacity hover:opacity-100">Explore service →</Link>
           </motion.div>
         ))}
       </div>
     </div>
   </section>
-  {selectedService && <ServiceQuestionnaire service={selectedService} onClose={() => setSelectedService(null)} />}
+
   </>;
 };
 
