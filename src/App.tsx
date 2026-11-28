@@ -9,6 +9,7 @@ import LaunchGate from "./components/LaunchGate";
 import ProjectNotebook from "./components/ProjectNotebook";
 import LegalPage from "./pages/LegalPage";
 import StartPage from "./pages/StartPage";
+import SagpCart from "./pages/SagpCart";
 import Sagp from "./pages/Sagp";
 import SagpService from "./pages/SagpService";
 import WorkWithAquila from "./pages/WorkWithAquila";
@@ -31,6 +32,7 @@ const App = () => (
           <Route path="/intellectual-property" element={<LegalPage kind="intellectual-property" />} />
           <Route path="/privacy" element={<LegalPage kind="privacy" />} />
           <Route path="/terms" element={<LegalPage kind="terms" />} />
+          <Route path="/soar-as-you-go/cart" element={<SagpCart />} />
           <Route path="/soar-as-you-go" element={<Sagp />} />
           <Route path="/soar-as-you-go/quick-fix" element={<SagpService offer="quick"/>}/>
           <Route path="/soar-as-you-go/black-friday-starter" element={<SagpService offer="starter"/>}/>
