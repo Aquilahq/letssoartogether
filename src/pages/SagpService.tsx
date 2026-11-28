@@ -3,7 +3,7 @@ import Seo from "@/components/Seo";
 import Footer from "@/components/Footer";
 import eagle from "@/assets/aquila-watermark-hd.png";
 const offers = {
- quick: {name:"Quick Fix",price:"$25",detail:"Early Black Friday offer through November 30. Regular price $35 starting December 1.",scope:"One minor website change, up to 15 minutes. Update text, an image, a link or formatting.",service:"Quick Fix",url:"https://buy.stripe.com/28E4gy1xGdnp1Tn5DY0oM04",slug:"quick-fix"},
+ quick: {name:"Quick Fix",price:"$25",detail:"Black Friday and Cyber Monday offer through November 30. Regular price $35 starting December 1.",scope:"One minor website change, up to 15 minutes. Update text, an image, a link or formatting.",service:"Quick Fix",url:"https://buy.stripe.com/28E4gy1xGdnp1Tn5DY0oM04",slug:"quick-fix"},
  starter:{name:"Black Friday Starter",price:"$79",detail:"Includes a $25 credit toward a future service of $95 or more within 30 days. One per business.",scope:"Choose a website review, marketing review or technology consultation.",service:"Black Friday Starter",url:"https://buy.stripe.com/5kQ8wOdgo835eG91nI0oM05",slug:"black-friday-starter"},
  professional:{name:"Professional Service",price:"$95",detail:"One hour of professional support.",scope:"Website, marketing or technology support with an agreed scope.",service:"Professional Support",url:"https://buy.stripe.com/00w7sKdgo2IL41v6I20oM06",slug:"professional-service"}
 };
