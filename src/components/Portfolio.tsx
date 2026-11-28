@@ -13,7 +13,7 @@ const projects: Array<{ title: string; category: string; color: string; image?: 
   { title: "Logos for Businesses", category: "Business identity · Since 1995", color: "from-primary/20 to-primary/5", image: "/logos/logo-showcase-preview.jpg", lightboxImage: "/logos/logo-archive.jpg", featured: true },
   { title: "Agape Dance Movement", category: "Dance · Movement & expression", color: "from-fuchsia-100/70 to-primary/15", image: "/agape-dance-movement-coming-soon.png", comingSoon: true },
   { title: "Horizon Tech Launch", category: "Coming Soon", color: "from-primary/10 to-primary/20", image: "/horizon-tech-launch-coming-soon.png", comingSoon: true },
-  { title: "HUMAT", category: "Walmart Winner of the Year · Community platform", color: "from-emerald-100/60 to-primary/15", image: "/humat-preview.jpg", comingSoon: true },
+  { title: "HUMAT", category: "Walmart Winner of the Year · Community platform", color: "from-emerald-100/60 to-primary/15", image: "/humat-preview.jpg", href: "https://humat.aquilaconsulting.workers.dev/" },
 ];
 
 const Portfolio = () => {
