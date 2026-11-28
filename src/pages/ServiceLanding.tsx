@@ -31,7 +31,7 @@ const ServiceLanding = () => {
           <button onClick={() => setOpen(true)} className="rounded-full border border-border px-6 py-3 font-semibold">Open questionnaire</button>
         </div>
       </section>
-      <section className="mt-12"><h2 className="font-display text-2xl font-bold">Explore other services</h2><div className="mt-4 flex flex-wrap gap-4">{services.filter(s => s.slug !== slug).map(s => <Link key={s.slug} to={"/services/" + s.slug} className="text-primary underline">{s.title}</Link>)}<Link to="/soar-as-you-go" className="text-primary underline">SOAR As You Go</Link><Link to="/government-contracting" className="text-primary underline">Government & RFPs</Link></div></section>
+      <section className="mt-12"><h2 className="font-display text-2xl font-bold">Explore other services</h2><div className="mt-4 flex flex-wrap gap-4">{services.filter(s => s.slug !== slug).map(s => <Link key={s.slug} to={"/services/" + s.slug} className="text-primary underline">{s.title}</Link>)}<Link to="/soar-as-you-go" className="text-primary underline">Soar As You Go</Link><Link to="/government-contracting" className="text-primary underline">Government & RFPs</Link></div></section>
     </main>
     <Footer />
     {open && <ServiceQuestionnaire service={service} onClose={() => setOpen(false)} />}
