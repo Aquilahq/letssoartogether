@@ -5,7 +5,7 @@ import Services from "../components/Services";
 import Brands from "../components/Brands";
 import Portfolio from "../components/Portfolio";
 import Contact from "../components/Contact";
-import ProjectNotebook from "../components/ProjectNotebook";
+import AudiencePaths from "../components/AudiencePaths";
 import Perspective from "../components/Perspective";
 import AboutFounder from "../components/AboutFounder";
 import Footer from "../components/Footer";
@@ -19,13 +19,13 @@ const Index = () => {
       <Navbar />
       <main id="main-content">
       <Hero heroImage={heroImage} desktopHeroImage={desktopHeroImage} />
+      <AudiencePaths />
       <InstitutionalServices />
       <Brands />
       <Services />
       <Portfolio />
       <Perspective />
       <AboutFounder />
-      <ProjectNotebook />
       <Contact />
       <Footer />
       </main>

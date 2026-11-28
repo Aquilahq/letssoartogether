@@ -8,7 +8,7 @@ const links = [
   { label: "Services", href: "#services" },
   { label: "Government & RFPs", href: "/government-contracting" },
   { label: "Work", href: "#work" },
-  { label: "Vision Lab", href: "#project-notebook" },
+  { label: "Vision Lab", href: "/vision-lab" },
   { label: "SOAR As You Go", href: "/soar-as-you-go" },
   { label: "Start", href: "/start" },
 ];
